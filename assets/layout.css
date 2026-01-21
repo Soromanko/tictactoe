@@ -1,0 +1,84 @@
+:root {
+    --box-size: 120px;
+    --border-radius: 12px;
+    --cross-color: #de1b1b;
+    --circle-color: #1877f2;
+    --grid-gap: 16px;
+}
+
+body {
+    background: #f4f7fa;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Mřížka pro hru (3x3) */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, var(--box-size));
+    grid-template-rows: repeat(3, var(--box-size));
+    gap: var(--grid-gap);
+    justify-content: center;
+    align-items: center;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: calc(var(--border-radius) + var(--grid-gap));
+    box-shadow: 0 2px 16px rgba(34, 69, 100, 0.07);
+    padding: 28px 18px;
+    max-width: 420px;
+}
+
+/* Styl políček */
+.box {
+    width: var(--box-size);
+    height: var(--box-size);
+    background: #fdfdfd;
+    border: 3px solid #bbb;
+    border-radius: var(--border-radius);
+    box-sizing: border-box;
+    position: relative;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+    box-shadow: 0 1px 6px rgba(100, 100, 100, 0.06);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+}
+
+.box:hover {
+    background: #f1fafe;
+    border-color: #1877f2;
+}
+
+.flex {
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: var(--border-radius);
+    background: black;
+}
+
+.flex > div {
+    margin: 25px;
+}
+
+.flex > div > h1 {
+    color: white;
+    font-size: 3rem;
+}
+
+.flex > div > p {
+    color: white;
+    font-size: 1rem;
+}
+
+.flex > div > button {
+    color: black;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: orange;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
